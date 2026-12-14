@@ -1,0 +1,8 @@
+{
+  "name": "skill-sob-medida",
+  "version": "1.0.0",
+  "description": "Entrevista você até o fim, procura as falhas, fecha um plano e só então cria a skill. Skill do Claude em português.",
+  "author": { "name": "Pedro Simões" },
+  "license": "MIT",
+  "keywords": ["skill", "criar-skill", "entrevista", "processos", "portugues"]
+}

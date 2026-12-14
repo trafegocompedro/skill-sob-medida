@@ -1,0 +1,13 @@
+{
+  "name": "skill-sob-medida",
+  "owner": { "name": "Pedro Simões", "url": "https://github.com/trafegocompedro" },
+  "metadata": { "description": "Skill do Claude que cria outras skills depois de entrevistar você até o fim." },
+  "plugins": [
+    {
+      "name": "skill-sob-medida",
+      "source": "./",
+      "description": "Entrevista você até o fim, procura as falhas, fecha um plano e só então cria a skill.",
+      "version": "1.0.0"
+    }
+  ]
+}
